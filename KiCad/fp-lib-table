@@ -3,4 +3,6 @@
   (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/footprint/easyeda2kicad.pretty")(options "")(descr ""))
   (lib (name "easyeda2kicad3d")(type "KiCad")(uri "${KIPRJMOD}/3d/easyeda2kicad.3dshapes")(options "")(descr ""))
   (lib (name "fuseholder")(type "KiCad")(uri "C:/Users/evanb/Documents/3557_2")(options "")(descr ""))
+  (lib (name "DRV")(type "KiCad")(uri "${KIPRJMOD}/symbols/easyeda2kicad.pretty")(options "")(descr ""))
+  (lib (name "symo")(type "KiCad")(uri "${KIPRJMOD}/symbols/easyeda2kicad.pretty")(options "")(descr ""))
 )
