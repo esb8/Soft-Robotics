@@ -134,7 +134,6 @@
 			(psnegative no)
 			(psa4output no)
 			(plot_black_and_white yes)
-			(plotinvisibletext no)
 			(sketchpadsonfab no)
 			(plotpadnumbers no)
 			(hidednponfab no)
@@ -13101,239 +13100,6 @@
 			)
 		)
 	)
-	(footprint "symo:FFC-SMD_FFC10032-04SBB123W5M"
-		(layer "F.Cu")
-		(uuid "5d015db1-5c3c-4572-8c82-2a0d624fa64a")
-		(at 82.15 120.25 180)
-		(property "Reference" "REF**"
-			(at 0 -5.4 0)
-			(layer "F.SilkS")
-			(uuid "27a39b2b-9f88-4924-ac4d-b68f32feb4a5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "FFC-SMD_FFC10032-04SBB123W5M"
-			(at 0 5.4 0)
-			(layer "F.Fab")
-			(uuid "e3338484-a585-4d29-8c82-88f102cad311")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7509c6c0-981b-4afc-b789-181cd51df2e9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b16d2f6f-4364-439c-945a-f79f563c2f68")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(attr smd)
-		(fp_line
-			(start 4.5 4.85)
-			(end 4.5 5.25)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7357bf4f-3c78-49b5-ab52-f8d7c6e22985")
-		)
-		(fp_line
-			(start 4.5 2.56)
-			(end 4.5 4.85)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8b341615-9ff5-4402-a38b-e040c613d281")
-		)
-		(fp_line
-			(start 4.5 -0.9)
-			(end 4.5 0.29)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9d4d4043-b080-4bbe-8147-2629020945ba")
-		)
-		(fp_line
-			(start 2.03 -0.9)
-			(end 4.5 -0.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "91373f56-5f1c-4c47-ad9e-ca74d66e0ac1")
-		)
-		(fp_line
-			(start -4.5 5.25)
-			(end 4.5 5.25)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "82c2ad39-ea6f-463f-97bf-54ce81117da8")
-		)
-		(fp_line
-			(start -4.5 4.85)
-			(end -4.5 5.25)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "eac8226d-0069-4293-b2eb-45fbed4f94c1")
-		)
-		(fp_line
-			(start -4.5 3.6)
-			(end 4.5 3.6)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bbbc7aaa-9606-4d68-a430-b5ffa6c14dec")
-		)
-		(fp_line
-			(start -4.5 2.56)
-			(end -4.5 4.85)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bc611c7c-8b1b-49c5-93f1-857af5e1b14c")
-		)
-		(fp_line
-			(start -4.5 -0.9)
-			(end -2.03 -0.9)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0e98b946-6dd6-4dde-9126-6b4a55b23ebe")
-		)
-		(fp_line
-			(start -4.5 -0.9)
-			(end -4.5 0.29)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c4091e7d-406c-49cb-9b04-c2d4712801e7")
-		)
-		(fp_circle
-			(center -1.48 -2.02)
-			(end -1.28 -2.02)
-			(stroke
-				(width 0.4)
-				(type solid)
-			)
-			(fill no)
-			(layer "Cmts.User")
-			(uuid "e278c985-88f7-4233-95d3-b09c4ab8fcd8")
-		)
-		(fp_circle
-			(center -4.45 -1.48)
-			(end -4.42 -1.48)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "26e80546-dce1-452d-94aa-d51e90fabfd0")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "fc34e1e9-971c-4512-8a9f-6ef2b9377e3e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" smd rect
-			(at -1.5 -1.4 180)
-			(size 0.6 1.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "cf8b12ae-6e7e-4759-b315-07578fc27a0a")
-		)
-		(pad "2" smd rect
-			(at -0.5 -1.4 180)
-			(size 0.6 1.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "9b2abf2c-191c-41b4-9257-9b9e856342e5")
-		)
-		(pad "3" smd rect
-			(at 0.5 -1.4 180)
-			(size 0.6 1.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "b25f4062-8367-48c2-9ad5-07a4b8c7da49")
-		)
-		(pad "4" smd rect
-			(at 1.5 -1.4 180)
-			(size 0.6 1.5)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "aabed159-c002-4e3a-b58b-84b5a34db957")
-		)
-		(pad "5" smd rect
-			(at 3.7 1.4 270)
-			(size 1.8 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "359b8a5f-b88e-4c80-aa7d-f6d0e52cf1a0")
-		)
-		(pad "6" smd rect
-			(at -3.7 1.4 270)
-			(size 1.8 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "c763d836-f1be-4526-98d8-ea8ea8921879")
-		)
-		(embedded_fonts no)
-		(model "C:/Users/evanb/Desktop/robot/KiCad/symbols/easyeda2kicad.3dshapes/FFC-SMD_FFC10032-04SBB123W5M.wrl"
-			(offset
-				(xyz 0 -1.87 -0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "PCM_JLCPCB:R_0603"
 		(layer "F.Cu")
 		(uuid "5f4447aa-ee65-4736-b1a2-6eba3cdfe84d")
@@ -23079,7 +22845,7 @@
 			(uuid "a4c1f03b-d35e-4dde-83f4-7d6645ba9272")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/evanb/Desktop/robot/KiCad/symbols/easyeda2kicad.3dshapes/TYPE-C-TH_L8.9-W3.1-H10.0.wrl"
+		(model "${KIPRJMOD}/3d/easyeda2kicad.3dshapes/TYPE-C-TH_L8.9-W3.1-H10.0.wrl"
 			(offset
 				(xyz 0 -0 0)
 			)
@@ -26259,18 +26025,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "af978415-a2cf-4425-950b-51c75744220c")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -0.25 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "67feef85-cba2-41ca-9235-e8b27a8e8825")
-			(effects
-				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
-				)
-			)
 		)
 		(pad "1" smd roundrect
 			(at -0.5 0)
@@ -40346,34 +40100,10 @@
 		(layer "Edge.Cuts")
 		(uuid "8115cf9e-af97-45ae-b092-bdc65e3b8316")
 	)
-	(gr_rect
-		(start 73.1 114.77)
-		(end 86.875 129.595)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(layer "Edge.Cuts")
-		(uuid "f61919cb-44ae-4ab2-ae42-c31ab679c39b")
-	)
 	(gr_text "look into ribbon cable"
 		(at 124.4 51.8 0)
 		(layer "F.Cu")
 		(uuid "9d8326bc-1fa6-4d7c-a55d-c661150620c8")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "3.3\n5\ncanh\ncanl"
-		(at 72.8 113.1 0)
-		(layer "F.Cu")
-		(uuid "bd22bc76-c789-445d-8b02-0397a1e25ed2")
 		(effects
 			(font
 				(size 1.5 1.5)
