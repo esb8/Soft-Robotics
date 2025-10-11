@@ -1,60 +1,45 @@
-  void HostServer () {   
-    IPAddress local_ip(192, 168, 1, 1);
-    IPAddress local_mask(255,255,255,0);
-    IPAddress gateway(192, 168, 1, 1);
-    Serial.begin(115200);
-    // WiFi.softAP(ssid,password);
-    // WiFi.softAPConfig(local_ip,gateway,local_mask);
-    Serial.println("");
-    Serial.print("AP set to ");
-    Serial.println(ssid);
-    Serial.print("IP address: ");
-    Serial.println(WiFi.softAPIP());
-    // Connect to WiFi network
-    WiFi.begin(ssid, password);
-    Serial.println("");
+#include "Global.h"
 
-    // Wait for connection
-    while (WiFi.status() != WL_CONNECTED)
-    {
-        delay(500);
-         Serial.print(".");
-    }
-    Serial.println("");
-    Serial.print("Connected to ");
-    Serial.println(ssid);
-    Serial.print("IP address: ");
-    Serial.println(WiFi.localIP());
+// Server setup stuff dw bout it 
+void onJavaScript(void) {
+    Serial.println("onJavaScript(void)");
+		server.setContentLength(jquery_min_js_v3_2_1_gz_len);
+		server.sendHeader(F("Content-Encoding"), F("gzip"));
+    server.send_P(200, "text/javascript",
+                reinterpret_cast<const char*>(jquery_min_js_v3_2_1_gz),
+                jquery_min_js_v3_2_1_gz_len);
+}
 
-    /*use mdns for host name resolution*/
-    if (!MDNS.begin(host))
-    { // http://esp32.local
-        Serial.println("Error setting up MDNS responder!");
-        while (1)
-        {
-            delay(1000);
-        }
-    }
-    Serial.println("mDNS responder started");
+String logBuffer;
+String logMessage(String text) {
+  logBuffer += text;
+  return logBuffer;
+}
 
-     /*return javascript jquery */
-  server.on("/jquery.min.js", HTTP_GET, onJavaScript);
+
+void ServerSetup() {
+    server.on("/jquery.min.js", HTTP_GET, onJavaScript);
 
     /*return index page which is stored in serverIndex */
-    server.on("/", HTTP_GET, []()
-              {
+    server.on("/style.css", HTTP_GET, [](){
+    server.send_P(200, "text/css", style_css);
+    });
+
+
+    server.on("/", HTTP_GET, []()   {
     server.sendHeader("Connection", "close");
-    server.send(200, "text/html", loginIndex); });
+    server.send_P(200, "text/html", serverIndex); });
+
     server.on("/serverIndex", HTTP_GET, []()
               {
     server.sendHeader("Connection", "close");
-    server.send(200, "text/html", serverIndex); });
+    server.send_P(200, "text/html", serverIndex); });
     /*handling uploading firmware file */
 
     server.on("/serial", HTTP_GET, []() {
     String html = "<meta http-equiv='refresh' content='1'><h3>Serial Monitor</h3>";
     html += "<pre>";
-    html += SerialDataBuffer;
+    html += logBuffer;
     html += "</pre>";
     server.send(200, "text/html", html);
     });
@@ -63,7 +48,7 @@
         "/update", HTTP_POST, []()
         {
     server.sendHeader("Connection", "close");
-    server.send(200, "text/plain", (Update.hasError()) ? "FAIL" : "OK");
+    server.send_P(200, "text/plain", (Update.hasError()) ? "FAIL" : "OK");
     ESP.restart(); },
         []()
         {
@@ -96,5 +81,4 @@
                 }
             }
         });
-    server.begin();
-  }
+}

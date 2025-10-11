@@ -1,7 +1,7 @@
 #include "MPU6500.h"
 #include <Wire.h>
 #include <math.h>
-
+#include "Global.h"
 #pragma once
 
 
@@ -27,7 +27,7 @@ bool i2cRead(uint8_t a, uint8_t r, uint8_t* b, size_t n) {
 }
 // read byte
 bool i2cRead8(uint8_t a, uint8_t r, uint8_t& v) { return i2cRead(a,r,&v,1); }
-
+// Must include in setup
 bool mpuInit() {
   // probe 0x68 then 0x69
   uint8_t who=0; mpuAddr=MPU_ADDR_68;
@@ -143,7 +143,6 @@ void readAndPrintIMU() {
   Serial.printf("[IMU: Gyro]  (°/s):  X=%.2f Y=%.2f Z=%.2f\r\n", gx_dps_f, gy_dps_f, gz_dps_f);
   Serial.printf("[IMU: Angles] (deg): Pitch=%.2f Roll=%.2f\r\n", pitch_deg, roll_deg);
 }
-
 
 
 
