@@ -1,7 +1,6 @@
-# Soft Robotics PCB
+# Soft Robotics PCB 
 
-Motor control, optical feedback, ADCs, sensors, servos, and a camera on a single board.  
-This project features a soft-robotics controller built around an ESP32 with an onboard camera, driver stages for multiple electromagnets, photoresistor sensing, SPI breakouts, and a UART header for easy flashing.
+This project features a soft-robotics controller built around an ESP32 with an onboard camera, driver stages for multiple electromagnets, photoresistor sensing, SPI breakouts, and a UART header for easy flashing all developed for **bio-inspired robotics** at [ELXIR LAB](https://www.torontomu.ca/elixir-lab/). 
 
 
 ## Features
